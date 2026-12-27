@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 15.0.0
+  version: "16.1.2"
 
 package:
   name: graphviz
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://gitlab.com/graphviz/graphviz/-/archive/${{ version }}/graphviz-${{ version }}.tar.gz
-    sha256: dfa5be5c311f760aa9c88273c8f8101bb11f50b0de8b29bbd54acff3adc2d563
+    sha256: 807e2ce60392e98c5cc3af160fa2946ac686d399a5baa3b6595137e9207f65ab
     patches:
       - patches/0001-Always-link-to-getopt-on-Windows.patch
       - patches/0002-Remove-requirement-of-hard-coded-DLLs-in-PATH.patch
